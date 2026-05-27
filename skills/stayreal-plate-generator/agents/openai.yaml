@@ -1,0 +1,4 @@
+interface:
+  display_name: "STAYREAL Plate Generator"
+  short_description: "Generate STAYREAL-style commemorative license plate prompts."
+  default_prompt: "帮我生成一张关于复旦大学的STAYREAL风格横向车牌"
