@@ -97,6 +97,18 @@ install-skill-from-github.py --repo MMJTT/STAYREAL_customized --path skills/stay
 
 安装后请重启 Codex，让新的 Skill 被发现。
 
+## 安装后测试
+
+重启 Codex 后，可以用下面的中文请求测试是否触发：
+
+```text
+帮我生成一张关于西安的 STAYREAL 横向车牌，右上角写 XI'AN，保留 SR 和 2007。
+```
+
+理想行为是：Codex 会调用 `stayreal-plate-generator`，先根据西安整理大雁塔、钟楼、城墙等元素，再生成带参考图约束的生图提示词。
+
+成功触发时，输出里通常会包含英文生图 prompt，并明确使用 `assets/official-city-plates-reference.jpeg` 作为风格参考；如果是学校/校园主题，还应同时引用 `assets/fudan-plate-example.png`。
+
 ## 仓库结构
 
 ```text
@@ -108,11 +120,13 @@ install-skill-from-github.py --repo MMJTT/STAYREAL_customized --path skills/stay
         ├── agents/
         │   └── openai.yaml
         ├── assets/
+        │   ├── NOTICE.md
         │   ├── fudan-plate-example.png
         │   └── official-city-plates-reference.jpeg
         └── references/
             ├── layout-rules.md
             ├── prompt-templates.md
+            ├── quality-checklist.md
             ├── style-reference.md
             └── theme-research.md
 ```
@@ -147,3 +161,11 @@ skills/stayreal-plate-generator
 ```text
 光华楼保持不变，只把 2007 调整到和 SR 一样大。
 ```
+
+## 版权与商标说明
+
+本仓库中的 Skill 文本、提示词模板和说明文档按 MIT License 发布。
+
+`assets/` 里的参考图用于风格学习和提示词构造，可能包含 STAYREAL 或其他第三方品牌、标识、城市/学校元素。MIT License 不授予这些第三方素材、商标、logo 或角色的使用权。
+
+本项目不是 STAYREAL 官方项目。公开传播、商用或二次分发生成图时，请自行确认相关授权与合规性。

@@ -23,16 +23,20 @@ Prompt reminders:
 
 - Require exact school name text if visible.
 - Use reference images for calligraphy, seals, mascot faces, and logo marks.
+- For Chinese school names, seals, anniversary marks, and logo-like typography, ask for or use a reference image when possible. If no reference exists, state that the result should be approximate and keep the text simple.
 - For buildings, mention real structural traits: roof shape, facade color, base/podium, tower count, window rhythm.
+- For school landmarks, accuracy often depends on the lower structure: base, podium, front steps, side wings, and ground connection. Include those traits explicitly.
 
 Example: Fudan University
 
 - Main gate with `复旦大学` calligraphy.
-- Guanghua Towers with twin towers, visible connecting podium/base, and blue vertical window grids.
+- Guanghua Towers with twin towers, visible connecting podium/base, side wings, ground connection, and blue vertical window grids. Do not render generic floating twin towers.
 - Xianghui Hall as a long low cream building with dark sloped roof.
 - Fudan seal and 120th anniversary plaque.
 - Fudan blue, cream, red brick, gold/red accents.
 - White magnolia as decorative flower.
+- If `2007` sits behind Guanghua Towers, keep the towers in front but adjust the number so no digit disappears entirely.
+- Preserve user-provided `复旦大学` calligraphy, anniversary logo, mascot mouth, and plaque layout when those are supplied as references.
 
 ## City Themes
 
@@ -69,6 +73,7 @@ When the user gives a character reference:
 - Keep optional accessories secondary.
 - Do not "improve" the character into a different polished sticker style if the reference is hand-drawn.
 - If a mouth or logo has been repeatedly corrected, make the prompt localized and explicit: replace only that part, preserve everything else.
+- Match line weight and texture: a thin hand-drawn mouth should not become a thick sticker moustache.
 
 ## Plaques, Logos, and Seals
 

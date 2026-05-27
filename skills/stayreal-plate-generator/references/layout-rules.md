@@ -9,7 +9,7 @@
 
 ## Fixed Text Layout
 
-- Top center: `STAYREAL`.
+- Top center: `STAYREAL`. Decorative side dashes, small slots, or hearts may flank it; the readable word stays exact.
 - Upper left: `ALWAYS TOGETHER`.
 - Upper right: custom label in a rounded capsule, such as `FUDAN`, `XI'AN`, `CHENGDU`.
 - Left number block: `SR`.
@@ -22,6 +22,7 @@ Keep `SR` and the right number visually equal:
 - Same foreground/background importance.
 - Same navy/cream or high-contrast plate-number treatment.
 - If one side overlaps a landmark, rebalance the other side visually.
+- If `2007` sits behind a tall landmark, each digit should remain partly visible unless the user explicitly wants deeper occlusion.
 
 ## Layering
 
@@ -49,6 +50,7 @@ Avoid:
 - Duplicating the same landmark in multiple places.
 - Generic tower shapes when the real building has a specific base, roofline, or silhouette.
 - Floating towers/buildings without visible base, podium, or ground connection.
+- Misrepresenting a real landmark as a generic building when a distinctive base, roofline, facade color, or silhouette is known.
 
 ## Decoration Density
 
@@ -69,6 +71,7 @@ Avoid:
 - Dense tree walls.
 - Too many petals.
 - Tiny unreadable details.
+- Large decorative branches that compete with `SR` unless the user explicitly wants that look.
 
 ## Style
 
